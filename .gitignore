@@ -1,0 +1,10 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Internal build skill (not part of the website)
+SKILL (1).md
+
+# Node (if you ever add tooling)
+node_modules/
